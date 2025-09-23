@@ -1,0 +1,220 @@
+/* =========================
+   Fonts & Base
+   ========================= */
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+
+
+body {
+  font-family: 'IBM Plex Mono', monospace;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+/* =========================
+   Brand Colours
+   ========================= */
+.bg-dark-blue { background-color: #120B40; }
+.bg-black { background-color: #000000; }
+.bg-orange { background-color: #ED8335; }
+.bg-white { background-color: #FFFFFF; }
+.bg-grey { background-color: #647684; }
+
+.text-dark-blue { color: #120B40; }
+.text-black { color: #000000; }
+.text-orange { color: #ED8335; }
+.text-white { color: #FFFFFF; }
+.text-grey { color: #647684; }
+.text-gold {color: #FFD700; }
+.text-silver {color: #C0C0C0; }
+
+
+/* =========================
+   Buttons
+   ========================= */
+.btn-orange {
+  background-color: #ED8335;
+  color: white;
+  border: none;
+}
+.btn-orange:hover {
+  background-color: #d36f2a;
+}
+
+/* =========================
+   Layout Helpers
+   ========================= */
+.full-width { width: 100%; margin: 0; padding: 0; }
+div.container { margin: 1em; }
+
+/* =========================
+   Navbar
+   ========================= */
+.navbar-3col .nav-section { flex-basis: 33.333%; }
+.sticky-top { position: sticky !important; top: 0; z-index: 1030; }
+
+#logo_res { max-width: 80px; height: auto; }
+
+.offcanvas.bg-dark-blue { background-color: rgba(18, 11, 64, 0.8); }
+.offcanvas .nav-link { color: #FFFFFF; }
+.offcanvas .nav-link:hover { color: #ED8335; }
+
+/* =========================
+   Footer
+   ========================= */
+footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 1em 2em;
+  background-color: #120B40;
+  color: white;
+}
+footer * { margin: 0.5em; }
+footer img { max-width: 100px; }
+footer .social-logo { max-width: 60px; }
+#ucc-png-logo { filter: drop-shadow(10px 1px 25px #ffffff); }
+
+/* =========================
+   Gallery
+   ========================= */
+.carousel-caption h5 {
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  display: inline-block;
+  padding: 0.4em 1em;
+  border-radius: 4px;
+  font-weight: 500;
+}
+.gallery-section { height: auto; }
+.gallery-image {
+  height: 87.9vh;
+  object-fit: cover;
+  object-position: center;
+}
+@media (max-width: 768px) {
+  .gallery-section { height: 50vh; overflow-y: auto; }
+  .gallery-image { height: 50vh; }
+}
+@media (max-width: 576px) {
+  .gallery-section { height: 40vh; overflow-y: auto; }
+  .gallery-image { height: 40vh; }
+}
+
+/* =========================
+   FAQ Section
+   ========================= */
+.faq-section { max-width: 900px; margin: 0 auto; }
+.accordion-button:not(.collapsed) {
+  background-color: #ED8335;
+  color: white;
+}
+.accordion-button:focus { box-shadow: none; }
+.accordion-body { background-color: #f9f9f9; }
+
+/* =========================
+   WIP Banner
+   ========================= */
+.wip-banner {
+  background-color: #ED8335;
+  color: white;
+  border: 3px dashed white;
+  font-weight: 600;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+}
+
+/* =========================
+   Sponsors Carousel Styling
+   ========================= */
+
+.sponsors-section {
+  background-color: #000;
+  color: #fff;
+  padding: 4rem 1rem;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.sponsors-section .container {
+  max-width: 1800px;
+  width: 100%;
+  padding: 0 1rem;
+}
+
+/* Heading colours */
+.text-gold {
+  color: #FFD700;
+}
+.text-silver {
+  color: #C0C0C0;
+}
+.text-orange {
+  color: #ED8335;
+}
+.text-white {
+  color: #FFFFFF;
+}
+
+/* Shared layout */
+.sponsor-slide {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* Logo styling */
+.sponsor-logo {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  padding: 10px;
+  transition: transform 0.2s ease;
+  filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.2));
+}
+
+.sponsor-logo:hover {
+  transform: scale(1.05);
+}
+
+.sponsor-logo--gold {
+  max-height: 150px;
+}
+.sponsor-logo--silver {
+  max-height: 120px;
+}
+.sponsor-logo--supporter {
+  max-height: 90px;
+}
+
+
+/* Controls */
+#sponsorsCarousel .carousel-control-prev-icon,
+#sponsorsCarousel .carousel-control-next-icon {
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  padding: 18px;
+  background-clip: content-box;
+}
+#sponsorsCarousel .carousel-control-prev:hover .carousel-control-prev-icon,
+#sponsorsCarousel .carousel-control-next:hover .carousel-control-next-icon {
+  background-color: #ED8335;
+}
+
+/* Indicators */
+#sponsorsCarousel .carousel-indicators [data-bs-target] {
+  background-color: rgba(255, 255, 255, 0.5);
+}
+#sponsorsCarousel .carousel-indicators .active {
+  background-color: #ED8335;
+}

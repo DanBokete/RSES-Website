@@ -1,0 +1,21 @@
+/* --- HEADER BLOCK DESIGN ---- */
+header a {
+  margin: 0 1em;
+  background-color: tomato;
+  padding: 0.5em 1em ;
+  border-radius: 0.5em;
+
+}
+
+header nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+header .logo {
+  width: 10em;
+  height: auto;
+  margin-right: 50em;
+}
